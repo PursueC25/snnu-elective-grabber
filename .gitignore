@@ -1,0 +1,14 @@
+# 本地个人配置与运行数据，绝不提交
+accounts.json
+accounts.local.json
+grab.log
+*.log
+.workbuddy/
+.probe/
+.probe_modes/
+.drill/
+__pycache__/
+*.pyc
+.venv/
+venv/
+.env

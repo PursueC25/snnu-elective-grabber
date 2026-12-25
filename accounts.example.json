@@ -1,0 +1,37 @@
+{
+  "interval_seconds": 30,
+  "max_courses_per_account": 1,
+  "stop_after_first": true,
+  "dashboard_port": 8765,
+  "headless": true,
+  "request_gap_seconds": 2.2,
+  "ratelimit_cooldown_seconds": 90,
+  "max_cycles_per_context": 45,
+  "max_minutes_per_context": 25,
+  "allow_time_conflict": false,
+  "accounts": [
+    { "label": "号1", "username": "20240001", "password": "请改成你的教务密码" },
+    { "label": "号2", "username": "20240002", "password": "请改成你的教务密码" }
+  ],
+  "targets": [
+    {
+      "code": "GE0000001",
+      "name": "示例通识课（请替换）",
+      "ban": "001",
+      "xf": "2.0",
+      "skfs": "理论",
+      "zc": "1-16周",
+      "jc": "周四[7-8节]",
+      "skdd": "文渊3112",
+      "xqmc": "长安校区",
+      "attr": "通识教育选修课/任选",
+      "kcfw": "zxggrx"
+    },
+    {
+      "code": "CS0000001",
+      "name": "示例专业必修课（请替换）",
+      "ban": "001",
+      "kcfw": "zxbnj"
+    }
+  ]
+}
